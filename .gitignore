@@ -1,0 +1,6 @@
+# Ignore Streamlit secrets file
+.streamlit/secrets.toml
+
+# Ignore Python virtual environment files
+venv/
+*.pyc
